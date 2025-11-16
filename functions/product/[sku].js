@@ -7,7 +7,7 @@ export const onRequest = async ({ env, params }) => {
     return new Response("Product Not Found", { status: 404 });
   }
 
-  // 大图区域初始显示第一张图片或视频封面
+  // 大图区域初始显示第一张图片或视频封
   const firstMedia = p.images?.[0] || (p.video ? "video" : "");
 
   const html = `
